@@ -1,0 +1,51 @@
+{
+  "name": "pieces-migrate",
+  "version": "0.1.0",
+  "description": "Export and replay Pieces memories between MCP endpoints.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anthony-at-pieces/pieces-migrate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/anthony-at-pieces/pieces-migrate/issues"
+  },
+  "homepage": "https://github.com/anthony-at-pieces/pieces-migrate#readme",
+  "main": "dist/cli/main.js",
+  "bin": {
+    "pieces-migrate": "./dist/cli/main.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "node scripts/prepare.mjs",
+    "start": "node dist/cli/main.js",
+    "dev": "tsx src/cli/main.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "pieces",
+    "mcp",
+    "migrate",
+    "memory"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "luxon": "^3.7.2"
+  },
+  "devDependencies": {
+    "@types/luxon": "^3.7.1",
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}
